@@ -1,0 +1,14 @@
+﻿SetTitleMatchMode, 2
+
+!+h::
+    IfWinExist, DOSBox
+    {
+        WinActivate
+        Sleep, 200
+        Send, !+h
+    }
+    else
+    {
+        MsgBox, DOSBox window not found! Check if it is open.
+    }
+return
